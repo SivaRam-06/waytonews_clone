@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Way2News</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        body {
+            font-family: 'Roboto Condensed', sans-serif;
+            font-size: 12.5px;
+        }
+        /* Hide scrollbar (minimal CSS needed) */
+        .overflow-auto::-webkit-scrollbar {
+            display: none;
+        }
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-dark text-light">
+
+    <!-- Navigation -->
+    <nav class="navbar fixed-top py-3 bg-dark" style="z-index: 1030;">
+        <div class="container-fluid">
+            <a class="navbar-brand ps-4 ps-lg-5" href="">
+                <img src="https://www.way2news.com/images/logo.svg" height="50">
+            </a>
+        </div>
+    </nav>
+
+    <!-- SECOND NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top"
+        style="top: 90px; z-index: 1029; border-top: 1px solid rgba(255,255,255,0.1);">
+
+        <div class="container-fluid px-3 px-lg-4">
+
+            <!-- TOGGLER -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- NAV CONTENT -->
+            <div class="collapse navbar-collapse align-items-end" style="top: 92px; z-index: 1029;" id="navbarNav">
+
+                <!-- NAV ITEMS -->
+                <div class="d-flex flex-nowrap align-items-start overflow-auto ms-auto gap-5">
+
+                    <ul class="navbar-nav flex-nowrap gap-2">
+
+                        <li class="nav-item mx-1">
+                            <a class="nav-link text-white text-uppercase" href="#home">Home</a>
+                        </li>
+
+                        <li class="nav-item mx-1">
+                            <a class="nav-link text-white text-uppercase" href="#languages">Languages</a>
+                        </li>
+
+                        <li class="nav-item mx-1">
+                            <a class="nav-link text-white text-uppercase" href="#features">Features</a>
+                        </li>
+
+                        <li class="nav-item mx-1">
+                            <a class="nav-link text-white text-uppercase" href="#app-tour">App Tour</a>
+                        </li>
+
+                        <li class="nav-item mx-1">
+                            <a class="nav-link text-white text-uppercase" href="#blog">Blog</a>
+                        </li>
+
+                        <li class="nav-item mx-1">
+                            <a class="nav-link text-white text-uppercase" href="#media">Media</a>
+                        </li>
+
+                        <li class="nav-item mx-1">
+                            <a class="nav-link text-white text-uppercase" href="#careers">Careers</a>
+                        </li>
+
+                        <li class="nav-item mx-1">
+                            <a class="nav-link text-white text-uppercase" href="events.html">Events</a>
+                        </li>
+
+                        <li class="nav-item mx-1">
+                            <a class="nav-link text-white text-uppercase" href="#contact">Contact Us</a>
+                        </li>
+
+                    </ul>
+                    <!-- RIGHT SECTION -->
+                    <div class="d-flex align-items-center ms-auto gap-3">
+
+                        <!-- BUTTON -->
+                        <a href="https://play.google.com/store/apps/details?id=sun.way2sms.hyd.com" class="btn bg-white text-dark fw-bold rounded-pill px-3 py-1.5">
+                            Get App Now
+                        </a>
+
+                        <!-- SOCIAL ICONS -->
+                        <a href="https://www.facebook.com/way2newsapp/"
+                            class="text-white bg-dark d-flex align-items-center justify-content-center rounded-circle"
+                            style="width: 30px; height: 40px;">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+
+                        <a href="https://www.linkedin.com/company/way2newsapp"
+                            class="text-white bg-dark d-flex align-items-center justify-content-center rounded-circle"
+                            style="width: 30px; height: 40px;">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+
+                        <a href="https://twitter.com/way2_news"
+                            class="text-white bg-dark d-flex align-items-center justify-content-center rounded-circle"
+                            style="width: 30px; height: 40px;">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+
+                        <a href="https://www.instagram.com/way2newsapp/"
+                            class="text-white bg-dark d-flex align-items-center justify-content-center rounded-circle"
+                            style="width: 30px; height: 40px;">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-dark py-5 mt-5"
+        style="background-image: url('https://www.way2news.com/images/banner2.gif'); background-size: cover; background-position: center; min-height: 400px;">
+        <div class="container h-100 d-flex align-items-center pt-5">
+            <div class="row justify-content-center text-center w-100">
+                <div class="col-12">
+                    <p class="text-uppercase fs-10 mb-1">News paane ka desi andaaz</p>
+                    <h2 class="display-8 fw-bold mb-2">INDIA'S #1 HYPERLOCAL SHORT NEWS APP</h2>
+                    <div class="mt-4">
+                        <a href="https://apps.apple.com/in/app/way2news-short-news-app/id1021537384" target="_blank">
+                            <img src="https://www.way2news.com/images/app-store.png" alt="App Store"
+                                class="img-fluid me-2" style="height: 50px;">
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=sun.way2sms.hyd.com" target="_blank">
+                            <img src="https://www.way2news.com/images/play-store.png" alt="Play Store" class="img-fluid"
+                                style="height: 50px;">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Languages Section -->
+    <section id="languages" class="py-0 bg-light">
+        <div class="container-sm">
+            <div class="row text-center g-4">
+
+                <!-- Row 1 -->
+                <div class="col-lg-3 col-sm-3 text-center">
+                    <div class="card bg-dark border-0 shadow-lg d-inline-block p-1 rounded-4" style="bottom: 150px;">
+                        <img class="img-fluid rounded-4 p-1 shadow-lg d-inline-block"
+                            src="https://www.way2news.com/images/hindi.png" alt="Hindi">
+                        <span class="d-block mx-auto mt-3 rounded"
+                            style="width:100px; height:6px; background:#323232;"></span>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-sm-3 text-center">
+                    <div class="card bg-dark border-0 shadow-lg d-inline-block p-1 rounded-4" style="bottom: 150px;">
+                        <img class="img-fluid bg-dark rounded-4 p-1 shadow-lg d-inline-block"
+                            src="https://www.way2news.com/images/bangla.png" alt="Bangla">
+                        <span class="d-block mx-auto mt-3 rounded"
+                            style="width:100px; height:6px; background:#323232;"></span>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-sm-3 text-center">
+                    <!-- mb-telugu replaced with responsive margin -->
+                    <div class="card bg-dark border-0 shadow-lg d-inline-block p-1 rounded-4" style="bottom: 100px;">
+                        <img class="img-fluid bg-dark rounded-4 p-1 shadow-lg d-inline-block"
+                            src="https://www.way2news.com/images/telugu.png" alt="Telugu">
+                        <span class="d-block mx-auto mt-3 rounded"
+                            style="width:100px; height:6px; background:#323232;"></span>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-sm-3 text-center">
+                    <div class="card bg-dark border-0 shadow-lg d-inline-block p-1 rounded-4" style="bottom: 150px;">
+                        <img class="img-fluid bg-dark rounded-4 p-1 shadow-lg d-inline-block"
+                            src="https://www.way2news.com/images/tamil.png" alt="Tamil">
+                        <span class="d-block mx-auto mt-3 rounded"
+                            style="width:100px; height:6px; background:#323232;"></span>
+                    </div>
+                </div>
+
+                <!-- Heading -->
+                <div class="clearfix">
+                    <h3 class="text-center text-dark">
+                        One App - Eight Languages<br>
+                        Read News In Your Preferred Language
+                    </h3>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="col-lg-3 col-sm-3 text-center">
+                    <div class="card bg-dark border-0 shadow-lg d-inline-block p-1 rounded-4" style="top: 100px;">
+                        <img class="img-fluid bg-dark rounded-4 p-1 shadow-lg d-inline-block"
+                            src="https://www.way2news.com/images/kannada.png" alt="Kannada">
+                        <span class="d-block mx-auto mt-3 rounded"
+                            style="width:100px; height:6px; background:#323232;"></span>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-sm-3 text-center">
+                    <div class="card bg-dark border-0 shadow-lg d-inline-block p-1 rounded-4" style="top: 170px;">
+                        <img class="img-fluid bg-dark rounded-4 p-1 shadow-lg d-inline-block"
+                            src="https://www.way2news.com/images/malayalam.png" alt="Malayalam">
+                        <span class="d-block mx-auto mt-3 rounded"
+                            style="width:100px; height:6px; background:#323232;"></span>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-sm-3 text-center">
+                    <div class="card bg-dark border-0 shadow-lg d-inline-block p-1 rounded-4" style="top: 100px;">
+                        <img class="img-fluid bg-dark rounded-4 p-1 shadow-lg d-inline-block"
+                            src="https://www.way2news.com/images/gujarathi.png" alt="Gujarathi">
+                        <span class="d-block mx-auto mt-3 rounded"
+                            style="width:100px; height:6px; background:#323232;"></span>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-sm-3 text-center">
+                    <div class="card bg-dark border-0 shadow-lg d-inline-block p-1 rounded-4" style="top: 100px;">
+                        <img class="img-fluid bg-dark rounded-4 p-1 shadow-lg d-inline-block"
+                            src="https://www.way2news.com/images/marathi.png" alt="Marathi">
+                        <span class="d-block mx-auto mt-3 rounded"
+                            style="width:100px; height:6px; background:#323232;"></span>
+                    </div>
+                </div>
+                <div class="clearfix"></div>
+            </div>
+    </section>
+
+    <!-- Counter Section -->
+    <div class="count-sec hyper">
+        <div class="hyper text-center text-white" style=" padding-top: 260px;">
+            <div class="container">
+                <p class="fs-4 fs-lg-5" style="font-size: 25px; font-weight: 200; padding: 0px 160px;">Way2News, India's
+                    largest hyperlocal news app covers news from 400 districts and
+                    generating more than 4 billion screen views every month - that's 3 times the entire Indian
+                    population. </p>
+            </div>
+        </div>
+
+        <div class="counters">
+            <div class="container text-center" style="padding: 70px;">
+                <div class="row">
+                    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-6">
+                        <div class="counter-box">
+                            <h1 class="counter fw-bold" style="color: #ffb327;">416138</h1>
+                            <h7 class="text-uppercase">Mandal stories</h7>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-6">
+                        <div class="counter-box">
+                            <h1 class="counter fw-bold" style="color: #ffb327;">240922</h1>
+                            <h7 class="text-uppercase">District stories </h7>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-6">
+                        <div class="counter-box">
+                            <h1 class="counter fw-bold" style="color: #ffb327;">110000</h1>
+                            <h7 class="text-uppercase">Village stories</h7>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-3 col-sm-6 col-xs-6">
+                        <div class="counter-box">
+                            <h1 class="counter fw-bold" style="color: #ffb327;">40000</h1>
+                            <h7 class="text-uppercase">Contributors</h7>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-5">
+                    <hr class="bg-white d-inline-block" width="190">
+                </div>
+                <h6 class="roboto-c pt-5">Stay up-to-date with news around the world, <br>in your favourite language.
+                </h6>
+
+                <p class="text-center" style="padding: 30px;">
+                    <a href="https://apps.apple.com/in/app/way2news-short-news-app/id1021537384" target="_blank"><img
+                            src="https://www.way2news.com/images/app-store2.png" alt=""></a>
+                    <a href="https://play.google.com/store/apps/details?id=sun.way2sms.hyd.com" target="_blank"><img
+                            src="https://www.way2news.com/images/play-store2.png" alt=""></a>
+                </p>
+            </div>
+        </div>
+        <div class="clearfix"></div>
+    </div>
+    </div>
+
+    <!-- Features Section -->
+    <section id="features" class="py-5 bg-light">
+        <div class="container">
+            <h3 class="text-start text-uppercase text-dark mb-5">Features</h3>
+            <div class="row g-4" style="padding-bottom: 60px;">
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center p-4 border-end border-bottom">
+                        <img src="https://www.way2news.com/images/share.png" alt="News Sharing" class="img-fluid mb-3"
+                            style="height: 60px;">
+                        <h6>News Sharing</h6>
+                        <p class="text-muted">Let your friends read the news you intend to share with them.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center p-4 border-end border-bottom">
+                        <img src="https://www.way2news.com/images/magazine.png" alt="Magazines" class="img-fluid mb-3"
+                            style="height: 60px;">
+                        <h6>Magazines</h6>
+                        <p class="text-muted">Travel, Health, Finance & many more- Pick Magazines of your favourite
+                            topic.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center p-4 border-end border-bottom">
+                        <img src="https://www.way2news.com/images/category.png" alt="Categories" class="img-fluid mb-3"
+                            style="height: 60px;">
+                        <h6>Categories</h6>
+                        <p class="text-muted">Cinema, Business or sports, read the News from the category of your
+                            preference.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center p-4 border-end border-bottom">
+                        <img src="https://www.way2news.com/images/nightmode.png" alt="Night Mode" class="img-fluid mb-3"
+                            style="height: 60px;">
+                        <h6>Night Mode</h6>
+                        <p class="text-muted">Reading in dark? Then make it better for your eyes with 'Night Mode'.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center p-4 border-end border-bottom">
+                        <img src="https://www.way2news.com/images/flip.png" alt="Flip Experience" class="img-fluid mb-3"
+                            style="height: 60px;">
+                        <h6>Flip Experience</h6>
+                        <p class="text-muted">Read the News articles at ease by just flipping them up and down.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center p-4 border-end border-bottom">
+                        <img src="https://www.way2news.com/images/polls.png" alt="Polls" class="img-fluid mb-3"
+                            style="height: 60px;">
+                        <h6>Polls</h6>
+                        <p class="text-muted">Participate in Polls on different issues and contribute your opinion.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center p-4 border-end border-bottom">
+                        <img src="https://www.way2news.com/images/buzz.png" alt="Top Buzz" class="img-fluid mb-3"
+                            style="height: 60px;">
+                        <h6>Top Buzz</h6>
+                        <p class="text-muted">Read the most trendy and widely shared flips from 'Top Buzz'.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="text-center p-4 border-end border-bottom">
+                        <img src="https://www.way2news.com/images/bookmark.png" alt="Bookmark" class="img-fluid mb-3"
+                            style="height: 60px;">
+                        <h6>Bookmark</h6>
+                        <p class="text-muted">Save the articles you want to revisit by adding them to 'My
+                            bookmarks'.</p>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- App Interface Section -->
+    <div id="app-tour" class="container-fluid text-white" style="background-color: #191919; overflow: visible;">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 col-md-6 py-5">
+                    <h5 class="display-5 fw-normal mb-4" style="font-size: 38px; max-width: 500px; line-height: 1.2;">
+                        Read news you love the most.
+                    </h5>
+                    <p class="mb-5 opacity-75" style="max-width: 450px; font-size: 1.2rem; line-height: 1.6;">
+                        Way2News brings real time news. We understand your
+                        reading preference and promise to deliver personalized
+                        news flips.
+                    </p>
+                    <div class="store-section">
+                        <h6 class="text-uppercase small fw-bold mb-3" style="letter-spacing: 1px;">Available On</h6>
+                        <div class="d-flex gap-3">
+                            <a href="https://apps.apple.com/in/app/way2news-short-news-app/id1021537384" class="transition-hover">
+                                <img src="https://www.way2news.com/images/app-store2.png" alt="App Store"
+                                    style="width: 160px;">
+                            </a>
+                            <a href="https://play.google.com/store/apps/details?id=sun.way2sms.hyd.com" class="transition-hover">
+                                <img src="https://www.way2news.com/images/play-store2.png" alt="Google Play"
+                                    style="width: 160px;">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-md-6 d-none d-md-block text-end">
+                    <img src="https://www.way2news.com/images/flip2.png" alt="App Interface" class="img-fluid" style="max-height: 600px;
+                            object-fit: contain;
+                            margin-top: -250px;
+                            margin-bottom: -50px;
+                            margin-right: -70px;
+                            position: relative;
+                            z-index: 10;
+                            float: right;">
+                </div>
+                <img src="https://www.way2news.com/images/flip-bg.png" class="img-responsive" alt="">
+            </div>
+        </div>
+    </div>
+
+    <!-- Blog Section -->
+    <section id="blog" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center text-dark mb-5 fw-normal" style="font-size: 2.5rem; letter-spacing: 1px;">Blog</h2>
+            <div class="row g-5">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://blog.way2news.com/wp-content/uploads/2023/12/1_v9Wrb_nZdNCALXXpX9TI4w.webp"
+                            class="card-img-top" alt="Blog Post">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="small text-muted">
+                                    <span style="border-left: 4px solid #ffc107; padding-left: 8px;">by Way2News</span>
+                                </span>
+                                <span class="small text-muted">December 18, 2023</span>
+                            </div>
+                            <h5 class="card-title fw-bold mb-3" style="color: #333; line-height: 1.4;">Are 'News' papers
+                                transforming from print to digital?</h5>
+                            <p class="card-text text-muted mb-4" style="font-size: 0.95rem;">A cup of chai/coffee and
+                                the morning newspaper were synonymous with the Indian start to the day. Newspapers were
+                                the town criers, heralding the breaking news to readers.</p>
+                            <a href="#" class="fw-bold text-decoration-none" style="color: #f1b000;">Read more...</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://blog.way2news.com/wp-content/uploads/2023/11/01-2.jpg" class="card-img-top"
+                            alt="Blog Post">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="small text-muted">
+                                    <span style="border-left: 4px solid #ffc107; padding-left: 8px;">by Way2News</span>
+                                </span>
+                                <span class="small text-muted">November 22, 2023</span>
+                            </div>
+                            <h5 class="card-title fw-bold mb-3" style="color: #333; line-height: 1.4;">Why Should Brands
+                                Switch to Mobile-first Approach?</h5>
+                            <p class="card-text text-muted mb-4" style="font-size: 0.95rem;">As your eyes flutter open,
+                                you instinctively reach for your phone. It's your alarm clock, your news source, and
+                                your weather forecast all in one.</p>
+                            <a href="#" class="fw-bold text-decoration-none" style="color: #f1b000;">Read more...</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="https://blog.way2news.com/wp-content/uploads/2023/06/1_s-VGspApY3-1Pl8pGaWFbQ.jpg"
+                            class="card-img-top" alt="Blog Post">
+                        <div class="card-body p-4">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="small text-muted">
+                                    <span style="border-left: 4px solid #ffc107; padding-left: 8px;">by Way2News</span>
+                                </span>
+                                <span class="small text-muted">June 27, 2023</span>
+                            </div>
+                            <h5 class="card-title fw-bold mb-3" style="color: #333; line-height: 1.4;">Native Content +
+                                Premium Language Audience is Gold. How do Brands target and where?</h5>
+                            <p class="card-text text-muted mb-4" style="font-size: 0.95rem;">Have you ever wondered what
+                                it takes to tap into the premium language audience base? How do brands thrive tapping
+                                into such a high-end consumer...</p>
+                            <a href="#" class="fw-bold text-decoration-none" style="color: #f1b000;">Read more...</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Section -->
+    <div class="py-5" id="media" style="background-color: #1a1a1a;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h6 class="text-uppercase fw-bold" style="color: #f1b000; letter-spacing: 2px;">As featured in</h6>
+                <h2 class="text-white fw-normal">Latest Updates from the Way2News</h2>
+            </div>
+            <div class="row g-4">
+
+                <div class="col-lg-6">
+                    <div class="border border-secondary p-3 h-100">
+                        <a href="#" class="d-flex align-items-center text-decoration-none">
+                            <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                <img src="https://www.way2news.com/images/logos/et-be-1.png" class="img-fluid"
+                                    alt="Logo">
+                            </div>
+                            <div class="ps-3">
+                                <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                    Viacom18's Mansi Shah joins Way2News as region head - West
+                                </p>
+                                <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">
+                                    by BE Staff, Published - OCT 17, 2024
+                                </small>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="border border-secondary p-3 h-100">
+                        <a href="#" class="d-flex align-items-center text-decoration-none">
+                            <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                <img src="https://www.way2news.com/images/logos/stb18-1.png" class="img-fluid"
+                                    alt="Logo">
+                            </div>
+                            <div class="ps-3">
+                                <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                    1 in 3 car buyers are likely to buy an electric vehicle: Way2News survey
+                                </p>
+                                <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">
+                                    by Storyboard18, Published - OCT 03, 2024
+                                </small>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="border border-secondary p-3 h-100">
+                        <a href="#" class="d-flex align-items-center text-decoration-none">
+                            <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                <img src="https://www.way2news.com/images/logos/the-ec-1.png" class="img-fluid"
+                                    alt="Logo">
+                            </div>
+                            <div class="ps-3">
+                                <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                    Hyperlocal news startup Way2News raises $14 million in funding from existing backer
+                                    WestBridge, others
+                                </p>
+                                <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">
+                                    by Ajay Rag, Published - SEP 17, 2024
+                                </small>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="border border-secondary p-3 h-100">
+                        <a href="#" class="d-flex align-items-center text-decoration-none">
+                            <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                <img src="https://www.way2news.com/images/logos/financial-express-1.png"
+                                    class="img-fluid" alt="Logo">
+                            </div>
+                            <div class="ps-3">
+                                <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                    BrandWagon Chai pe Charcha with Way2News' Raju Vanapala
+                                </p>
+                                <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">
+                                    by Gopika Nair, Published - SEP 14, 2024
+                                </small>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="https://www.techcircle.in/2024/08/08/how-way2news-is-leveraging-ai-for-faster-smarter-hyperlocal-reporting"
+                                target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/tech-circle-1.png" class="img-fluid"
+                                        alt="TechCircle">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        How Way2News is leveraging AI for faster, smarter hyperlocal reporting</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by Shraddha
+                                        Goled, Published - Aug 08, 2024</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="https://www.ptinews.com/press-release/south-india-s-investment-landscape-shifts-gold-reigns-fds-decline-stocks-gain-momentum-finds-way2news-survey/1702674"
+                                target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/pti-1.png" class="img-fluid"
+                                        alt="PTI">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        South India's Investment Landscape Shifts: Gold Reigns, FDs Decline, Stocks Gain
+                                        Momentum</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by PTI News,
+                                        Published - Aug 01, 2024</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="https://www.campaignindia.in/article/24-hours-with-raju-vanapala/497389"
+                                target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/campaign-1.png" class="img-fluid"
+                                        alt="Campaign">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        24 hours with... Raju Vanapala</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by Campaign
+                                        India, Published - JUL 25, 2024</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="https://twitter.com/way2_news/status/1535205916387119105" target="_blank"
+                                class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/twitter-1.png" class="img-fluid"
+                                        alt="Twitter">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        IMPORTANT ANNOUNCEMENT !! We raised $16.75 million in funding</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by Way2News
+                                        Twitter, Published - JUNE 10, 2022</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="https://www.thehindu.com/news/cities/Hyderabad/hyperlocal-news-app-way2news-raises-1675-m/article65511879.ece"
+                                target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/thehindu-1.png" class="img-fluid"
+                                        alt="The Hindu">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        Hyperlocal news app, Way2News, raises $16.75 m</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by SPECIAL
+                                        CORRESPONDENT, Published - JUNE 10, 2022</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="https://www.moneycontrol.com/news/business/startup/way2news-raises-16-75-million-led-by-westbridge-capital-8662391.html"
+                                target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/mc-1.png" class="img-fluid"
+                                        alt="MoneyControl">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        Way2News raises $16.75 million led by WestBridge Capital</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by CR
+                                        SUKUMAR, Published - JUNE 09, 2022</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="https://www.thehindubusinessline.com/info-tech/hyperlocal-news-app-way2news-raises-130-cr-in-series-a/article65509853.ece"
+                                target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/businessline-1.png"
+                                        class="img-fluid" alt="BusinessLine">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        Hyperlocal news app Way2News raises ₹130 cr in Series-A</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by K V
+                                        Kurmanath, Published - Jun 09, 2022</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="http://startuphyderabad.com/vernacular-short-news-app-way2news-raises-16-75-mn-in-series-a-round-led-by-westbridge-capital/"
+                                target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/start-uphyd-1.png" class="img-fluid"
+                                        alt="Startup Hyderabad">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        Vernacular news app raises $16.75 mn in Series-A round</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by Tata
+                                        Teja, Published - JUNE 09, 2022</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="https://www.msn.com/en-in/money/topstories/way2news-raises-16-75-million-led-by-westbridge-capital/ar-AAYfdK3"
+                                target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/msn-1.png" class="img-fluid"
+                                        alt="MSN">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        Way2News raises $16.75 million led by WestBridge Capital</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by CR
+                                        Sukumar, Published - Jun 09, 2022</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="http://www.uniindia.com/~/hyderabad-based-way2news-raises-16-75-million-in-series-a-round/Business%20Economy/news/2753259.html"
+                                target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/uniindia-1.png" class="img-fluid"
+                                        alt="UniIndia">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        Hyderabad-based Way2News raises $16.75 million in series-A</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by Tata
+                                        Teja, Published - JUNE 09, 2022</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="https://yourstory.com/2022/06/funding-vernacular-short-news-app-way2news-westbridge-capital"
+                                target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/yourstory-1.png" class="img-fluid"
+                                        alt="YourStory">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        [Funding alert] Short news app Way2News raises $16.75M</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by Sujata
+                                        Sangwan, Published - Jun 09, 2022</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="https://inc42.com/buzz/hyperlocal-news-app-way2news-bags-16-75-mn-to-expand-user-base-in-southern-states/"
+                                target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/inc42-1.png" class="img-fluid"
+                                        alt="Inc42">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        Hyperlocal News App Way2News Bags $16.75 Mn To Expand User Base</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by Jaspreet
+                                        Kaur, Published - JUNE 09, 2022</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="https://www.outlookindia.com/business/way2news-raises-16-75-million-in-series-a-funding-news-201372"
+                                target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/outlook-1.png" class="img-fluid"
+                                        alt="Outlook">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        Way2news Raises $16.75 Million In Series-A Funding</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by Press
+                                        Trust of India, Published - Jun 09, 2022</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="border border-secondary p-3 h-100">
+                            <a href="https://telanganatoday.com/hyderabad-based-way2news-raises-rs-130-crore"
+                                target="_blank" class="d-flex align-items-center text-decoration-none">
+                                <div class="pe-3 border-end border-secondary" style="width: 140px;">
+                                    <img src="https://www.way2news.com/images/logos/telangana-today-1.png"
+                                        class="img-fluid" alt="Telangana Today">
+                                </div>
+                                <div class="ps-3">
+                                    <p class="text-white mb-1 fw-medium" style="font-size: 0.95rem; line-height: 1.4;">
+                                        Hyderabad-based Way2News raises Rs 130 crore</p>
+                                    <small class="text-secondary text-uppercase" style="font-size: 0.7rem;">by TELANGANA
+                                        TODAY, Published - Jun 09, 2022</small>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-5 mb-5">
+                    <a href="media.html" class="btn btn-outline-light btn-sm px-4 rounded-0">Read More...</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Careers Section -->
+    <section id="careers" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center text-dark mb-5 fw-normal" style="font-size: 2.5rem; letter-spacing: 1px;">Careers</h2>
+            <p class="text-center text-muted">Join our team and help shape the future of hyperlocal news. Check back for exciting opportunities!</p>
+        </div>
+    </section>
+
+    <!-- review section -->
+    <div class="bg-light py-5" id="reviews" style="background-color: #f9f9f9 !important;">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-normal" style="color: #333; font-size: 2rem;">Loved by more than 20
+                million Indians!</h2>
+
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                        <div class="carousel-inner text-center">
+
+                            <div class="carousel-item active">
+                                <p class="text-muted mx-auto mb-4"
+                                    style="max-width: 700px; font-size: 1.1rem; line-height: 1.6;">
+                                    The best news app. I tried almost all news apps for updated and latest breaking
+                                    news but all are in vein. Also other news apps occupy large space on hard card
+                                    but Way2News doesn't. I find Way2News the best app ever with latest breaking
+                                    news, light in weight, beautiful GUI. Thanks to Way2News team.
+                                </p>
+                                <div class="mb-2">
+                                    <span style="color: #ffc107;"><i class="fas fa-star"></i></span>
+                                    <span style="color: #ffc107;"><i class="fas fa-star"></i></span>
+                                    <span style="color: #ffc107;"><i class="fas fa-star"></i></span>
+                                    <span style="color: #ffc107;"><i class="fas fa-star"></i></span>
+                                    <span style="color: #ffc107;"><i class="fas fa-star-half-alt"></i></span>
+                                </div>
+                                <h6 class="fw-bold mb-3" style="color: #333;">Hriday S. Singh Parihar</h6>
+                                <div class="d-flex justify-content-center">
+                                    <img src="https://www.way2news.com/images/testi3.png"
+                                        class="rounded-circle border shadow-sm"
+                                        style="width: 80px; height: 80px; object-fit: cover;" alt="User">
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <p class="text-muted mx-auto mb-4"
+                                    style="max-width: 700px; font-size: 1.1rem; line-height: 1.6;">
+                                    Exceptional hyperlocal coverage. I get news about my village before it even hits
+                                    the local television channels. The "Flip" interface is very addictive and easy
+                                    to use while commuting. Highly recommended for vernacular readers!
+                                </p>
+                                <div class="mb-2">
+                                    <span style="color: #ffc107;"><i class="fas fa-star"></i></span>
+                                    <span style="color: #ffc107;"><i class="fas fa-star"></i></span>
+                                    <span style="color: #ffc107;"><i class="fas fa-star"></i></span>
+                                    <span style="color: #ffc107;"><i class="fas fa-star"></i></span>
+                                    <span style="color: #ffc107;"><i class="fas fa-star"></i></span>
+                                </div>
+                                <h6 class="fw-bold mb-3" style="color: #333;">Aishwarya Goyal</h6>
+                                <div class="d-flex justify-content-center">
+                                    <img src="https://www.way2news.com/images/testi4.png"
+                                        class="rounded-circle border shadow-sm"
+                                        style="width: 80px; height: 80px; object-fit: cover;" alt="User">
+                                </div>
+                            </div>
+
+                            <div class="carousel-item">
+                                <p class="text-muted mx-auto mb-4"
+                                    style="max-width: 700px; font-size: 1.1rem; line-height: 1.6;">
+                                    Being a student, this app helps me stay informed about current affairs without
+                                    wasting hours. The summaries are crisp, and the content is verified. It is
+                                    definitely the most trusted news source on my phone.
+                                </p>
+                                <div class="mb-2">
+                                    <span style="color: #ffc107;"><i class="fas fa-star"></i></span>
+                                    <span style="color: #ffc107;"><i class="fas fa-star"></i></span>
+                                    <span style="color: #ffc107;"><i class="fas fa-star"></i></span>
+                                    <span style="color: #ffc107;"><i class="fas fa-star"></i></span>
+                                    <span style="color: #ffc107;"><i class="far fa-star"></i></span>
+                                </div>
+                                <h6 class="fw-bold mb-3" style="color: #333;">Mounika Kompally</h6>
+                                <div class="d-flex justify-content-center">
+                                    <img src="https://www.way2news.com/images/testi2.png"
+                                        class="rounded-circle border shadow-sm"
+                                        style="width: 80px; height: 80px; object-fit: cover;" alt="User">
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <button class="carousel-control-prev" type="button" data-bs-target="#reviewCarousel"
+                            data-bs-slide="prev" style="width: 5%;">
+                            <img src="https://www.way2news.com/images/arrow-left.png" style="width: 30px; opacity: 0.5;"
+                                alt="Prev">
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#reviewCarousel"
+                            data-bs-slide="next" style="width: 5%;">
+                            <img src="https://www.way2news.com/images/arrow-right.png"
+                                style="width: 30px; opacity: 0.5;" alt="Next">
+                        </button>
+
+                        <div class="carousel-indicators" style="position: relative; margin-top: 30px;">
+                            <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="0"
+                                class="active bg-dark" aria-current="true"
+                                style="width: 10px; height: 10px; border-radius: 50%;"></button>
+                            <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="1"
+                                class="bg-secondary" style="width: 10px; height: 10px; border-radius: 50%;"></button>
+                            <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="2"
+                                class="bg-secondary" style="width: 10px; height: 10px; border-radius: 50%;"></button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="container my-5" id="contacts">
+        <div class="app_download bg-white text-dark p-5 rounded-4 shadow">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-md-6 mb-4 mb-md-0">
+                    <h2 class="fw-bold mb-3" style="font-size: 2.5rem; line-height: 1.2;">
+                        Download <br> Way2News App Now
+                    </h2>
+                    <p class="opacity-75 fs-5">
+                        India is gravitating to short news. Why not read news in your native language?
+                    </p>
+                </div>
+
+                <div class="col-lg-6 col-md-6 text-md-end">
+                    <div class="and-play">
+                        <p class="text-uppercase small fw-bold mb-3 opacity-50" style="letter-spacing: 1px;">Available
+                            on</p>
+                        <div class="d-flex flex-wrap justify-content-md-end gap-3">
+                            <a href="https://apps.apple.com/in/app/way2news-short-news-app/id1021537384"
+                                target="_blank">
+                                <img src="https://www.way2news.com/images/app-store2.png" alt="App Store"
+                                    style="width: 170px;">
+                            </a>
+                            <a href="https://play.google.com/store/apps/details?id=sun.way2sms.hyd.com" target="_blank">
+                                <img src="https://www.way2news.com/images/play-store2.png" alt="Play Store"
+                                    style="width: 170px;">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact" class="bg-white py-4 border-top">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 text-center text-lg-start mb-3 mb-lg-0">
+                    <span class="text-muted small">
+                        Copyright © 2024 Way2News Private Limited. All rights reserved.
+                    </span>
+                </div>
+
+                <div class="col-lg-7 text-center text-lg-end">
+                    <div
+                        class="d-flex flex-wrap justify-content-center justify-content-lg-end align-items-center gap-3">
+                        <div class="footer-links d-flex flex-wrap gap-2 me-lg-3 justify-content-center">
+                            <a href="terms.html" class="text-decoration-none text-muted small border-end pe-2">Terms &
+                                Conditions</a>
+                            <a href="privacy_policy.html"
+                                class="text-decoration-none text-muted small border-end pe-2">Privacy Policy</a>
+                            <a href="contact.html" class="text-decoration-none text-muted small">Grievance</a>
+                        </div>
+
+                        <div class="d-flex gap-2">
+                            <a href="https://www.facebook.com/way2newsapp/" target="_blank">
+                                <img src="https://www.way2news.com/images/facebook-1.png" alt="FB" style="width: 24px;">
+                            </a>
+                            <a href="https://twitter.com/way2_news" target="_blank">
+                                <img src="https://www.way2news.com/images/twitter.png" alt="Twitter"
+                                    style="width: 24px;">
+                            </a>
+                            <a href="https://www.instagram.com/way2newsapp/" target="_blank">
+                                <img src="https://www.way2news.com/images/group-9.png" alt="IG" style="width: 24px;">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
